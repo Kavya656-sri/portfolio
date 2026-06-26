@@ -1,0 +1,881 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Kavya Sri K | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/geist@1.3.0/dist/fonts/geist-sans/style.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/geist@1.3.0/dist/fonts/geist-mono/style.css" rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Geist+Sans:wght@100..900&amp;display=swap" rel="stylesheet">
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-surface": "#e2e1eb",
+                        "inverse-on-surface": "#2f3037",
+                        "on-secondary-fixed": "#001a42",
+                        "on-secondary-fixed-variant": "#004395",
+                        "surface-dim": "#12131a",
+                        "tertiary-fixed-dim": "#c8c6c8",
+                        "surface-container-lowest": "#0c0e14",
+                        "surface-container-highest": "#33343c",
+                        "on-tertiary": "#313032",
+                        "tertiary-container": "#a4a2a5",
+                        "inverse-primary": "#006c49",
+                        "on-primary-container": "#00422b",
+                        "on-background": "#e2e1eb",
+                        "tertiary-fixed": "#e5e1e4",
+                        "primary-container": "#10b981",
+                        "on-tertiary-fixed": "#1c1b1d",
+                        "on-primary-fixed": "#002113",
+                        "secondary-fixed-dim": "#adc6ff",
+                        "on-surface-variant": "#bbcabf",
+                        "primary-fixed": "#6ffbbe",
+                        "on-surface": "#e2e1eb",
+                        "on-error": "#690005",
+                        "on-primary": "#003824",
+                        "secondary-container": "#0566d9",
+                        "surface": "#12131a",
+                        "outline-variant": "#3c4a42",
+                        "on-secondary": "#002e6a",
+                        "primary-fixed-dim": "#4edea3",
+                        "on-primary-fixed-variant": "#005236",
+                        "surface-variant": "#33343c",
+                        "secondary": "#adc6ff",
+                        "surface-bright": "#383940",
+                        "surface-container-low": "#1a1b22",
+                        "surface-container": "#1e1f26",
+                        "error-container": "#93000a",
+                        "error": "#ffb4ab",
+                        "on-error-container": "#ffdad6",
+                        "secondary-fixed": "#d8e2ff",
+                        "outline": "#86948a",
+                        "surface-container-high": "#282a31",
+                        "primary": "#4edea3",
+                        "tertiary": "#c8c6c8",
+                        "on-secondary-container": "#e6ecff",
+                        "background": "#12131a",
+                        "on-tertiary-container": "#39393b",
+                        "on-tertiary-fixed-variant": "#474649",
+                        "surface-tint": "#4edea3"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "stack-xs": "0.25rem",
+                        "gutter": "1.5rem",
+                        "container-max": "1280px",
+                        "margin-page": "2rem",
+                        "stack-md": "1rem",
+                        "stack-lg": "2rem",
+                        "stack-sm": "0.5rem"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Geist Sans"],
+                        "mono-stat": ["Geist Mono"],
+                        "body-lg": ["Geist Sans"],
+                        "headline-sm": ["Geist Sans"],
+                        "headline-md": ["Geist Sans"],
+                        "mono-label": ["Geist Mono"],
+                        "headline-lg": ["Geist Sans"],
+                        "headline-lg-mobile": ["Geist Sans"],
+                        "body-sm": ["Geist Sans"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", { "lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400" }],
+                        "mono-stat": ["16px", { "lineHeight": "1", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "letterSpacing": "0", "fontWeight": "400" }],
+                        "headline-sm": ["24px", { "lineHeight": "1.3", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "headline-md": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "mono-label": ["13px", { "lineHeight": "1", "letterSpacing": "0.05em", "fontWeight": "500" }],
+                        "headline-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.04em", "fontWeight": "700" }],
+                        "headline-lg-mobile": ["32px", { "lineHeight": "1.2", "fontWeight": "700" }],
+                        "body-sm": ["14px", { "lineHeight": "1.5", "letterSpacing": "0", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: #12131a;
+            color: #e2e1eb;
+            font-family: 'Geist Sans', sans-serif;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            vertical-align: middle;
+        }
+
+        .bg-surface-glass {
+            background: rgba(18, 19, 26, 0.8);
+            backdrop-filter: blur(12px);
+        }
+
+        .skill-ticker-animation {
+            display: flex;
+            white-space: nowrap;
+            animation: scroll 30s linear infinite;
+        }
+
+        @keyframes scroll {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(-50%);
+            }
+        }
+
+        .border-border-subtle {
+            border-color: #27272a;
+        }
+
+        .hero-title {
+            font-size: 72px;
+            line-height: 1.05;
+            letter-spacing: -0.04em;
+            font-weight: 700;
+        }
+
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 48px;
+            }
+        }
+    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400..900&display=swap" rel="stylesheet">
+</head>
+
+<body class="flex flex-col min-h-screen">
+    <!-- TopAppBar from JSON -->
+    <header class="fixed top-0 w-full z-50 backdrop-blur-md border-b border-border-subtle bg-surface-glass">
+        <div class="flex justify-between items-center max-w-container-max mx-auto px-gutter h-20">
+            <div class="flex items-center gap-stack-sm">
+                <span class="material-symbols-outlined text-primary" data-icon="terminal">terminal</span>
+                <span class="font-headline-lg font-bold text-primary">Kavya Sri K</span>
+            </div>
+            <div class="flex items-center gap-stack-lg ml-auto">
+                <div class="hidden md:flex gap-stack-lg">
+                    <a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200"
+                        href="#about">About</a>
+                    <a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200"
+                        href="#skills">Skills</a>
+                    <a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200"
+                        href="#experience">Experience</a>
+                    <a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200"
+                        href="#projects">Projects</a>
+                    <a class="text-on-surface-variant font-medium hover:text-primary transition-colors duration-200"
+                        href="#contact">Contact</a>
+                </div>
+                <a href="https://drive.google.com/file/d/1sbOYDZcSFYj5zTCnmhMeGuVk1mLjVwfb/view?usp=drive_link"
+                    target="_blank" rel="noopener noreferrer"
+                    class="bg-primary-container text-on-primary-container px-stack-md py-stack-xs rounded-lg font-mono-label hover:opacity-80 transition-opacity inline-flex items-center justify-center">
+                    Resume
+                </a>
+            </div>
+        </div>
+    </header>
+    <main class="flex-grow pt-24">
+        <!-- Hero Section -->
+        <section class="px-gutter py-stack-lg max-w-container-max mx-auto">
+            <div class="flex flex-col gap-stack-md">
+                <h1 class="hero-title text-on-surface">Kavya Sri K</h1>
+                <h2 class="font-headline-sm text-primary max-w-2xl">Aspiring Software Engineer | Full-Stack &amp; AI
+                    Developer</h2>
+                <p class="font-body-md text-on-surface-variant max-w-xl">
+                    Building scalable web applications, intelligent AI solutions, and user-centric digital experiences
+                    through modern engineering and problem-solving.
+                </p>
+                <div class="flex flex-wrap gap-stack-md pt-stack-xs">
+                    <a href="#projects"
+                        class="bg-primary text-on-primary px-6 py-3 rounded font-mono-stat hover:scale-[0.98] transition-transform inline-flex items-center justify-center">View
+                        Projects</a>
+                    <a href="https://drive.google.com/file/d/1sbOYDZcSFYj5zTCnmhMeGuVk1mLjVwfb/view?usp=drive_link"
+                        target="_blank" rel="noopener noreferrer"
+                        class="border border-outline text-on-surface px-6 py-3 rounded font-mono-stat hover:border-primary transition-colors inline-flex items-center justify-center">Download
+                        Resume</a>
+                </div>
+                <div class="flex gap-8 pt-stack-md">
+                    <a class="group relative flex flex-col items-center" href="https://github.com/Kavya656-sri">
+                        <span
+                            class="text-primary text-xs font-mono-label mb-2 opacity-0 group-hover:opacity-100 transition-opacity duration-200">GitHub</span>
+                        <div
+                            class="w-14 h-14 rounded-full border-2 border-border-subtle flex items-center justify-center group-hover:border-primary group-hover:bg-primary/10 transition-all duration-200">
+                            <svg class="w-8 h-8" viewBox="0 0 24 24" fill="currentColor" style="color: #4edea3">
+                                <path
+                                    d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z" />
+                            </svg>
+                        </div>
+                    </a>
+                    <a class="group relative flex flex-col items-center"
+                        href="https://www.linkedin.com/in/kavya-sri-kanagaraj-022a14293/">
+                        <span
+                            class="text-primary text-xs font-mono-label mb-2 opacity-0 group-hover:opacity-100 transition-opacity duration-200">LinkedIn</span>
+                        <div
+                            class="w-14 h-14 rounded-full border-2 border-border-subtle flex items-center justify-center group-hover:border-primary group-hover:bg-primary/10 transition-all duration-200">
+                            <svg class="w-8 h-8" viewBox="0 0 24 24" fill="currentColor" style="color: #4edea3">
+                                <path
+                                    d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                            </svg>
+                        </div>
+                    </a>
+                    <a class="group relative flex flex-col items-center"
+                        href="https://leetcode.com/u/KavyaSri_Kanagaraj/">
+                        <span
+                            class="text-primary text-xs font-mono-label mb-2 opacity-0 group-hover:opacity-100 transition-opacity duration-200">LeetCode</span>
+                        <div
+                            class="w-14 h-14 rounded-full border-2 border-border-subtle flex items-center justify-center group-hover:border-primary group-hover:bg-primary/10 transition-all duration-200">
+                            <svg class="w-8 h-8" viewBox="0 0 24 24" fill="currentColor" style="color: #4edea3">
+                                <path
+                                    d="M5 2h14a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2m0 2v16h14V4H5m9 7h2v5h-2v-5m-3 0h2v5h-2v-5m-3-2h2v7h-2v-7z" />
+                            </svg>
+                        </div>
+                    </a>
+                    <a class="group relative flex flex-col items-center" href="mailto:kavyakanagaraj2@gmail.com">
+                        <span
+                            class="text-primary text-xs font-mono-label mb-2 opacity-0 group-hover:opacity-100 transition-opacity duration-200">Email</span>
+                        <div
+                            class="w-14 h-14 rounded-full border-2 border-border-subtle flex items-center justify-center group-hover:border-primary group-hover:bg-primary/10 transition-all duration-200">
+                            <svg class="w-8 h-8" viewBox="0 0 24 24" fill="currentColor" style="color: #4edea3">
+                                <path
+                                    d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                            </svg>
+                        </div>
+                    </a>
+                </div>
+            </div>
+            <!-- Stats Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-stack-md mt-stack-sm">
+                <div class="p-stack-md border border-border-subtle bg-surface-container rounded-lg">
+                    <div class="text-primary font-mono-stat text-headline-sm">200+</div>
+                    <div class="text-on-surface-variant font-mono-label uppercase tracking-widest pt-2">LeetCode</div>
+                </div>
+                <div class="p-stack-md border border-border-subtle bg-surface-container rounded-lg">
+                    <div class="text-primary font-mono-stat text-headline-sm">4</div>
+                    <div class="text-on-surface-variant font-mono-label uppercase tracking-widest pt-2">Major Projects
+                    </div>
+                </div>
+                <div class="p-stack-md border border-border-subtle bg-surface-container rounded-lg">
+                    <div class="text-primary font-mono-stat text-headline-sm">2+</div>
+                    <div class="text-on-surface-variant font-mono-label uppercase tracking-widest pt-2">Internships
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Skill Ticker -->
+        <div class="w-full overflow-hidden bg-surface-container-low border-y border-border-subtle py-4 mt-stack-sm">
+            <div class="skill-ticker-animation font-mono-label text-on-surface-variant flex items-center gap-stack-lg">
+                <span class="">REACT</span> <span class="text-primary">•</span>
+                <span class="">FASTAPI</span> <span class="text-primary">•</span>
+                <span class="">PYTHON</span> <span class="text-primary">•</span>
+                <span class="">JAVA</span> <span class="text-primary">•</span>
+                <span class="">MYSQL</span> <span class="text-primary">•</span>
+                <span class="">GENERATIVE AI</span> <span class="text-primary">•</span>
+                <span class="">FIREBASE</span> <span class="text-primary">•</span>
+                <span class="">POSTGRESQL</span> <span class="text-primary">•</span>
+                <span class="">FIGMA</span> <span class="text-primary">•</span>
+                <!-- Duplicate for seamless scroll -->
+                <span class="">REACT</span> <span class="text-primary">•</span>
+                <span class="">FASTAPI</span> <span class="text-primary">•</span>
+                <span class="">PYTHON</span> <span class="text-primary">•</span>
+                <span class="">JAVA</span> <span class="text-primary">•</span>
+                <span class="">MYSQL</span> <span class="text-primary">•</span>
+                <span class="">GENERATIVE AI</span> <span class="text-primary">•</span>
+                <span class="">FIREBASE</span> <span class="text-primary">•</span>
+                <span class="">POSTGRESQL</span> <span class="text-primary">•</span>
+                <span class="">FIGMA</span>
+            </div>
+        </div>
+        <!-- About Section -->
+        <section class="px-gutter min-h-screen max-w-container-max mx-auto flex flex-col justify-center" id="about">
+            <!-- Section Title -->
+            <div class="mb-stack-lg">
+                <h3 class="font-mono-label text-primary uppercase tracking-[0.2em] mb-stack-sm">Who I Am</h3>
+                <h2 class="font-headline-md text-on-surface">About Me</h2>
+            </div>
+
+            <!-- Two Column Layout -->
+            <div class="grid md:grid-cols-5 gap-stack-lg items-start mb-stack-lg">
+                <!-- Left Column: Profile Image -->
+                <div class="md:col-span-2 flex justify-center md:justify-start">
+                    <div class="w-full max-w-sm">
+                        <div
+                            class="aspect-square rounded-2xl border-2 border-border-subtle bg-surface-container overflow-hidden hover:border-primary transition-colors duration-300 flex items-center justify-center">
+                            <img src="kavya crop img.jpeg" alt="Profile" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Column: About Content -->
+                <div class="md:col-span-3 flex flex-col gap-stack-md">
+                    <!-- Main About Text -->
+                    <div>
+                        <p class="font-body-lg text-on-surface leading-relaxed mb-stack-sm">
+                            I am a final-year B.Tech Computer Science and Business Systems student at <span
+                                class="text-primary font-semibold">Dr. N.G.P Institute of Technology</span> with a
+                            strong passion for software engineering, full-stack development, and artificial
+                            intelligence.
+                        </p>
+                        <p class="font-body-md text-on-surface-variant leading-relaxed mb-stack-sm">
+                            My academic journey has equipped me with both technical expertise and business-oriented
+                            problem-solving skills, enabling me to build scalable software solutions that create
+                            real-world impact.
+                        </p>
+                        <p class="font-body-md text-on-surface-variant leading-relaxed">
+                            I enjoy transforming ideas into functional digital products, continuously learning emerging
+                            technologies, and solving complex challenges through clean, efficient, and user-focused
+                            development.
+                        </p>
+                    </div>
+
+                    <!-- Education Cards -->
+                    <div class="grid grid-cols-2 gap-stack-sm mt-stack-sm">
+                        <div
+                            class="p-stack-sm border border-border-subtle bg-surface-container rounded-lg hover:border-primary hover:bg-surface-container-high transition-all duration-300">
+                            <div class="text-xs font-mono-label text-on-surface-variant uppercase tracking-widest mb-1">
+                                College</div>
+                            <div class="text-sm font-semibold text-on-surface mb-1">Dr. N.G.P Institute</div>
+                            <div class="text-xs text-primary font-mono-label">B.Tech – CS & BS</div>
+                        </div>
+                        <div
+                            class="p-stack-sm border border-border-subtle bg-surface-container rounded-lg hover:border-primary hover:bg-surface-container-high transition-all duration-300">
+                            <div class="text-xs font-mono-label text-on-surface-variant uppercase tracking-widest mb-1">
+                                CGPA</div>
+                            <div class="text-2xl font-bold text-primary">8.55</div>
+                        </div>
+                        <div
+                            class="p-stack-sm border border-border-subtle bg-surface-container rounded-lg hover:border-primary hover:bg-surface-container-high transition-all duration-300">
+                            <div class="text-xs font-mono-label text-on-surface-variant uppercase tracking-widest mb-1">
+                                School</div>
+                            <div class="text-sm font-semibold text-on-surface">Bharathi Vidyalaya</div>
+                        </div>
+                        <div
+                            class="p-stack-sm border border-border-subtle bg-surface-container rounded-lg hover:border-primary hover:bg-surface-container-high transition-all duration-300">
+                            <div class="text-xs font-mono-label text-on-surface-variant uppercase tracking-widest mb-1">
+                                12th Score</div>
+                            <div class="text-2xl font-bold text-primary">85%</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+
+
+            <!-- Stats Cards
+<div class="grid grid-cols-2 md:grid-cols-4 gap-stack-md mt-stack-lg">
+<div class="p-stack-md border border-border-subtle bg-surface-container rounded-lg hover:border-primary hover:bg-surface-container-high transition-all duration-300 text-center">
+<div class="text-primary font-mono-stat text-headline-sm mb-1">8.55</div>
+<div class="text-on-surface-variant font-mono-label uppercase tracking-widest text-xs">CGPA</div>
+</div>
+<div class="p-stack-md border border-border-subtle bg-surface-container rounded-lg hover:border-primary hover:bg-surface-container-high transition-all duration-300 text-center">
+<div class="text-primary font-mono-stat text-headline-sm mb-1">85%</div>
+<div class="text-on-surface-variant font-mono-label uppercase tracking-widest text-xs">12th Score</div>
+</div>
+<div class="p-stack-md border border-border-subtle bg-surface-container rounded-lg hover:border-primary hover:bg-surface-container-high transition-all duration-300 text-center">
+<div class="text-primary font-mono-stat text-headline-sm mb-1">200+</div>
+<div class="text-on-surface-variant font-mono-label uppercase tracking-widest text-xs">LeetCode</div>
+</div>
+<div class="p-stack-md border border-border-subtle bg-surface-container rounded-lg hover:border-primary hover:bg-surface-container-high transition-all duration-300 text-center">
+<div class="text-primary font-mono-stat text-headline-sm mb-1">4</div>
+<div class="text-on-surface-variant font-mono-label uppercase tracking-widest text-xs">Projects</div>
+</div>
+</div> -->
+        </section>
+        <!-- Skills Section -->
+        <section class="px-gutter min-h-screen bg-surface-container-lowest flex flex-col justify-center scroll-mt-24"
+            id="skills">
+            <div class="max-w-container-max mx-auto w-full">
+                <!-- Section Header -->
+                <div class="mb-8 mt-6 text-center">
+                    <h3 class="text-primary uppercase tracking-[0.2em] mb-3 text-4xl font-extrabold"
+                        style="font-family: 'Outfit', sans-serif;">Skills</h3>
+                    <h2 class="font-headline-lg text-on-surface mb-1">Technical Expertise</h2>
+                    <h2 class="font-headline-lg text-primary">&amp; Technologies</h2>
+                </div>
+
+                <!-- Skills Cards Grid -->
+                <div class="grid grid-cols-1 gap-6">
+
+                    <!-- Languages Card -->
+                    <div
+                        class="group bg-surface hover:bg-surface-container transition-all duration-300 hover:shadow-[0_0_25px_rgba(78,222,163,0.4)] rounded-xl p-8 cursor-pointer">
+                        <div class="flex items-center gap-3 mb-6">
+                            <span class="material-symbols-outlined text-primary" data-icon="terminal">terminal</span>
+                            <h3 class="font-headline-sm text-on-surface">Programming Languages</h3>
+                        </div>
+                        <div class="grid grid-cols-2 md:grid-cols-5 gap-4">
+                            <div
+                                class="flex flex-col items-center text-center p-3 rounded-lg bg-surface-container group-hover:bg-surface-container-high transition-colors">
+                                <span class="text-base font-bold text-on-surface">Python</span>
+                            </div>
+                            <div
+                                class="flex flex-col items-center text-center p-3 rounded-lg bg-surface-container group-hover:bg-surface-container-high transition-colors">
+                                <span class="text-base font-bold text-on-surface">Java</span>
+                            </div>
+                            <div
+                                class="flex flex-col items-center text-center p-3 rounded-lg bg-surface-container group-hover:bg-surface-container-high transition-colors">
+                                <span class="text-base font-bold text-on-surface">JavaScript</span>
+                            </div>
+                            <div
+                                class="flex flex-col items-center text-center p-3 rounded-lg bg-surface-container group-hover:bg-surface-container-high transition-colors">
+                                <span class="text-base font-bold text-on-surface">HTML5</span>
+                            </div>
+                            <div
+                                class="flex flex-col items-center text-center p-3 rounded-lg bg-surface-container group-hover:bg-surface-container-high transition-colors">
+                                <span class="text-base font-bold text-on-surface">CSS3</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Frontend Card -->
+                    <div
+                        class="group bg-surface hover:bg-surface-container transition-all duration-300 hover:shadow-[0_0_25px_rgba(78,222,163,0.4)] rounded-xl p-8 cursor-pointer">
+                        <div class="flex items-center gap-3 mb-6">
+                            <span class="material-symbols-outlined text-primary" data-icon="layers">layers</span>
+                            <h3 class="font-headline-sm text-on-surface">Frontend Development</h3>
+                        </div>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                            <div
+                                class="flex flex-col items-center text-center p-3 rounded-lg bg-surface-container group-hover:bg-surface-container-high transition-colors">
+                                <span class="text-base font-bold text-on-surface">React</span>
+                            </div>
+                            <div
+                                class="flex flex-col items-center text-center p-3 rounded-lg bg-surface-container group-hover:bg-surface-container-high transition-colors">
+                                <span class="text-base font-bold text-on-surface">Bootstrap</span>
+                            </div>
+                            <div
+                                class="flex flex-col items-center text-center p-3 rounded-lg bg-surface-container group-hover:bg-surface-container-high transition-colors">
+                                <span class="text-base font-bold text-on-surface">Tailwind CSS</span>
+                            </div>
+                            <div
+                                class="flex flex-col items-center text-center p-3 rounded-lg bg-surface-container group-hover:bg-surface-container-high transition-colors">
+                                <span class="text-base font-bold text-on-surface">Responsive UI</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Backend & Databases Card -->
+                    <div
+                        class="group bg-surface hover:bg-surface-container transition-all duration-300 hover:shadow-[0_0_25px_rgba(78,222,163,0.4)] rounded-xl p-8 cursor-pointer">
+                        <div class="flex items-center gap-3 mb-6">
+                            <span class="material-symbols-outlined text-primary" data-icon="database">database</span>
+                            <h3 class="font-headline-sm text-on-surface">Backend &amp; Databases</h3>
+                        </div>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                            <div
+                                class="flex flex-col items-center text-center p-3 rounded-lg bg-surface-container group-hover:bg-surface-container-high transition-colors">
+                                <span class="text-base font-bold text-on-surface">FastAPI</span>
+                            </div>
+                            <div
+                                class="flex flex-col items-center text-center p-3 rounded-lg bg-surface-container group-hover:bg-surface-container-high transition-colors">
+                                <span class="text-base font-bold text-on-surface">MySQL</span>
+                            </div>
+                            <div
+                                class="flex flex-col items-center text-center p-3 rounded-lg bg-surface-container group-hover:bg-surface-container-high transition-colors">
+                                <span class="text-base font-bold text-on-surface">PostgreSQL</span>
+                            </div>
+                            <div
+                                class="flex flex-col items-center text-center p-3 rounded-lg bg-surface-container group-hover:bg-surface-container-high transition-colors">
+                                <span class="text-base font-bold text-on-surface">Firebase</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- AI & Emerging Technologies Card -->
+                    <div
+                        class="group bg-surface hover:bg-surface-container transition-all duration-300 hover:shadow-[0_0_25px_rgba(78,222,163,0.4)] rounded-xl p-8 cursor-pointer">
+                        <div class="flex items-center gap-3 mb-6">
+                            <span class="material-symbols-outlined text-primary" data-icon="neurology">neurology</span>
+                            <h3 class="font-headline-sm text-on-surface">AI &amp; Emerging Tech</h3>
+                        </div>
+                        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                            <div
+                                class="flex flex-col items-center text-center p-3 rounded-lg bg-surface-container group-hover:bg-surface-container-high transition-colors">
+                                <span class="text-base font-bold text-on-surface">Generative AI</span>
+                            </div>
+                            <div
+                                class="flex flex-col items-center text-center p-3 rounded-lg bg-surface-container group-hover:bg-surface-container-high transition-colors">
+                                <span class="text-base font-bold text-on-surface">Lyzr</span>
+                            </div>
+                            <div
+                                class="flex flex-col items-center text-center p-3 rounded-lg bg-surface-container group-hover:bg-surface-container-high transition-colors">
+                                <span class="text-base font-bold text-on-surface">Prompt Engineering</span>
+                            </div>
+                            <div
+                                class="flex flex-col items-center text-center p-3 rounded-lg bg-surface-container group-hover:bg-surface-container-high transition-colors">
+                                <span class="text-base font-bold text-on-surface">AI Automation</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Tools & Design Card -->
+                    <div
+                        class="group bg-surface hover:bg-surface-container transition-all duration-300 hover:shadow-[0_0_25px_rgba(78,222,163,0.4)] rounded-xl p-8 cursor-pointer">
+                        <div class="flex items-center gap-3 mb-6">
+                            <span class="material-symbols-outlined text-primary"
+                                data-icon="construction">construction</span>
+                            <h3 class="font-headline-sm text-on-surface">Tools &amp; Design</h3>
+                        </div>
+                        <div class="grid grid-cols-2 md:grid-cols-6 gap-4">
+                            <div
+                                class="flex flex-col items-center text-center p-3 rounded-lg bg-surface-container group-hover:bg-surface-container-high transition-colors">
+                                <span class="text-base font-bold text-on-surface">Git</span>
+                            </div>
+                            <div
+                                class="flex flex-col items-center text-center p-3 rounded-lg bg-surface-container group-hover:bg-surface-container-high transition-colors">
+                                <span class="text-base font-bold text-on-surface">GitHub</span>
+                            </div>
+                            <div
+                                class="flex flex-col items-center text-center p-3 rounded-lg bg-surface-container group-hover:bg-surface-container-high transition-colors">
+                                <span class="text-base font-bold text-on-surface">Figma</span>
+                            </div>
+                            <div
+                                class="flex flex-col items-center text-center p-3 rounded-lg bg-surface-container group-hover:bg-surface-container-high transition-colors">
+                                <span class="text-base font-bold text-on-surface">Google Stitch</span>
+                            </div>
+                            <div
+                                class="flex flex-col items-center text-center p-3 rounded-lg bg-surface-container group-hover:bg-surface-container-high transition-colors">
+                                <span class="text-base font-bold text-on-surface">VS Code</span>
+                            </div>
+                            <div
+                                class="flex flex-col items-center text-center p-3 rounded-lg bg-surface-container group-hover:bg-surface-container-high transition-colors">
+                                <span class="text-base font-bold text-on-surface">Postman</span>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+        <!-- Experience -->
+        <section
+            class="px-gutter min-h-screen flex flex-col justify-start pt-12 max-w-container-max mx-auto scroll-mt-24"
+            id="experience">
+            <h2 class="text-center text-4xl font-extrabold text-on-surface mb-stack-lg"
+                style="font-family: 'Outfit', sans-serif;">Professional Experience</h2>
+            <div class="relative border-l border-border-subtle ml-3 flex flex-col gap-stack-lg">
+                <!-- Exp 1 -->
+                <div class="relative pl-8">
+                    <div class="absolute -left-[5px] top-2 w-2 h-2 bg-primary rounded-full"></div>
+                    <div class="flex flex-col gap-stack-xs">
+                        <span class="font-mono-label text-primary">May 2026 — Aug 2026</span>
+                        <h4 class="font-headline-sm text-on-surface">Software Developer Intern</h4>
+                        <p class="font-body-md text-on-surface font-semibold">Kambaa Inc</p>
+                        <p class="font-body-sm text-on-surface-variant mt-2">Developed and enhanced web-based
+                            applications focused on productivity tracking, workflow automation, and analytics dashboards
+                            using Python, Flask, JavaScript, HTML, and CSS. Collaborated on feature development,
+                            testing, debugging, and performance optimization while building scalable solutions to
+                            improve business operations and user productivity.</p>
+                    </div>
+                </div>
+                <!-- Exp 2 -->
+                <div class="relative pl-8">
+                    <div class="absolute -left-[5px] top-2 w-2 h-2 bg-primary rounded-full"></div>
+                    <div class="flex flex-col gap-stack-xs">
+                        <span class="font-mono-label text-primary">June 2025 — June 2025</span>
+                        <h4 class="font-headline-sm text-on-surface">Web Intern</h4>
+                        <p class="font-body-md text-on-surface font-semibold">Kiran ITES</p>
+                        <p class="font-body-sm text-on-surface-variant mt-2">Developed and redesigned business websites
+                            using HTML, CSS, and Bootstrap while ensuring responsive user experiences across devices.
+                            Implemented on-page SEO best practices, optimized website structure, and enhanced search
+                            visibility to improve overall website performance and user engagement.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Projects -->
+        <section class="px-6 pb-6 max-w-[1280px] mx-auto scroll-mt-24" id="projects">
+            <h2 class="text-center text-4xl font-extrabold text-on-surface mb-stack-lg"
+                style="font-family: 'Outfit', sans-serif;">Projects</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+            <!-- Project 1 -->
+            <div class="project-card bg-[#1a1b22] border border-border-subtle rounded-2xl p-5 flex flex-col gap-4">
+              <div class="flex items-start justify-between">
+                <span
+                  class="text-xs font-semibold text-primary uppercase tracking-widest border border-primary/20 px-3 py-1 rounded-full bg-primary/5">Productivity
+                  · AI</span>
+                <span class="material-symbols-outlined text-on-surface-variant text-2xl">monitoring</span>
+              </div>
+              <div>
+                <h2 class="text-xl font-bold text-on-surface leading-snug">AI-Powered Productivity Tracking System with
+                  Remote Agent Architecture</h2>
+                <p class="text-on-surface-variant text-sm mt-3 leading-relaxed">A minimalist productivity app that monitors
+                  task duration and provides deep-work analytics based on Pomodoro methodologies.</p>
+              </div>
+              <div class="flex flex-wrap gap-2 mt-auto">
+                <span class="text-xs font-mono bg-[#1e1f26] px-3 py-1 rounded text-on-surface-variant">Python</span>
+                <span class="text-xs font-mono bg-[#1e1f26] px-3 py-1 rounded text-on-surface-variant">Flask</span>
+                <span class="text-xs font-mono bg-[#1e1f26] px-3 py-1 rounded text-on-surface-variant">PostgreSql</span>
+                <span class="text-xs font-mono bg-[#1e1f26] px-3 py-1 rounded text-on-surface-variant">HTML,CSS,JS</span>
+                <span class="text-xs font-mono bg-[#1e1f26] px-3 py-1 rounded text-on-surface-variant">GEN AI</span>
+
+            </div>
+              <div class="flex gap-4 pt-2 border-t border-border-subtle">
+                <a href="https://github.com/Kavya656-sri/System-tracker" class="flex items-center gap-1 text-sm font-semibold text-primary hover:underline">
+                  <span class="material-symbols-outlined text-[18px]">code</span> GitHub
+                </a>
+                <!-- <a href="#"
+                  class="flex items-center gap-1 text-sm font-semibold text-on-surface-variant hover:text-primary">
+                  <span class="material-symbols-outlined text-[18px]">open_in_new</span> Demo
+                </a> -->
+              </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div class="project-card bg-[#1a1b22] border border-border-subtle rounded-2xl p-5 flex flex-col gap-4">
+              <div class="flex items-start justify-between">
+                <span
+                  class="text-xs font-semibold text-primary uppercase tracking-widest border border-primary/20 px-3 py-1 rounded-full bg-primary/5">Generative
+                  AI</span>
+                <span class="material-symbols-outlined text-on-surface-variant text-2xl">smart_toy</span>
+              </div>
+              <div>
+                <h2 class="text-xl font-bold text-on-surface leading-snug">AI Assisted Student Chatbot</h2>
+                <p class="text-on-surface-variant text-sm mt-3 leading-relaxed">An intelligent AI-powered assistant that helps students curate study materials, streamline academic research, and automate repetitive learning tasks.</p>
+              </div>
+              <div class="flex flex-wrap gap-2 mt-auto">
+                <span class="text-xs font-mono bg-[#1e1f26] px-3 py-1 rounded text-on-surface-variant">React</span>
+                <span class="text-xs font-mono bg-[#1e1f26] px-3 py-1 rounded text-on-surface-variant">FastAPI</span>
+                <span class="text-xs font-mono bg-[#1e1f26] px-3 py-1 rounded text-on-surface-variant">Tailwind CSS</span>
+                <span class="text-xs font-mono bg-[#1e1f26] px-3 py-1 rounded text-on-surface-variant">Python</span>
+              </div>
+              <div class="flex gap-4 pt-2 border-t border-border-subtle">
+                <a href="https://github.com/Kavya656-sri/AI-STUDENT-ASSISTANT-CHATBOT" class="flex items-center gap-1 text-sm font-semibold text-primary hover:underline">
+                  <span class="material-symbols-outlined text-[18px]">code</span> GitHub
+                </a>
+                <!-- <a href="#"
+                  class="flex items-center gap-1 text-sm font-semibold text-on-surface-variant hover:text-primary">
+                  <span class="material-symbols-outlined text-[18px]">open_in_new</span> Demo
+                </a> -->
+              </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div class="project-card bg-[#1a1b22] border border-border-subtle rounded-2xl p-5 flex flex-col gap-4">
+              <div class="flex items-start justify-between">
+                <span
+                  class="text-xs font-semibold text-primary uppercase tracking-widest border border-primary/20 px-3 py-1 rounded-full bg-primary/5">Web
+                  App</span>
+                <span class="material-symbols-outlined text-on-surface-variant text-2xl">cloud</span>
+              </div>
+              <div>
+                <h2 class="text-xl font-bold text-on-surface leading-snug">Weather API App</h2>
+                <p class="text-on-surface-variant text-sm mt-3 leading-relaxed">A responsive weather application that
+                  fetches real-time weather data using external APIs, displaying forecasts, temperature, humidity, and
+                  conditions with a clean UI.</p>
+              </div>
+              <div class="flex flex-wrap gap-2 mt-auto">
+                <span class="text-xs font-mono bg-[#1e1f26] px-3 py-1 rounded text-on-surface-variant">JavaScript</span>
+                <span class="text-xs font-mono bg-[#1e1f26] px-3 py-1 rounded text-on-surface-variant">React</span>
+                <span class="text-xs font-mono bg-[#1e1f26] px-3 py-1 rounded text-on-surface-variant">Tailwind CSs</span>
+                <span class="text-xs font-mono bg-[#1e1f26] px-3 py-1 rounded text-on-surface-variant">REST API</span>
+              </div>
+              <div class="flex gap-4 pt-2 border-t border-border-subtle">
+                <a href="https://github.com/Kavya656-sri/WeatherApp-API" class="flex items-center gap-1 text-sm font-semibold text-primary hover:underline">
+                  <span class="material-symbols-outlined text-[18px]">code</span> GitHub
+                </a>
+                <!-- <a href="#"
+                  class="flex items-center gap-1 text-sm font-semibold text-on-surface-variant hover:text-primary">
+                  <span class="material-symbols-outlined text-[18px]">open_in_new</span> Demo
+                </a> -->
+              </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div class="project-card bg-[#1a1b22] border border-border-subtle rounded-2xl p-5 flex flex-col gap-4">
+              <div class="flex items-start justify-between">
+                <span
+                  class="text-xs font-semibold text-primary uppercase tracking-widest border border-primary/20 px-3 py-1 rounded-full bg-primary/5">AI
+                  · Health</span>
+                <span class="material-symbols-outlined text-on-surface-variant text-2xl">biotech</span>
+              </div>
+              <div>
+                <h2 class="text-xl font-bold text-on-surface leading-snug">ML Based Periodontal Test</h2>
+                <p class="text-on-surface-variant text-sm mt-3 leading-relaxed">A machine learning model designed to detect
+                  periodontal diseases from radiography with 92% accuracy, integrated into a user-friendly diagnostic
+                  portal.</p>
+              </div>
+              <div class="flex flex-wrap gap-2 mt-auto">
+                <span class="text-xs font-mono bg-[#1e1f26] px-3 py-1 rounded text-on-surface-variant">Python</span>
+                <span class="text-xs font-mono bg-[#1e1f26] px-3 py-1 rounded text-on-surface-variant">TensorFlow</span>
+                <span class="text-xs font-mono bg-[#1e1f26] px-3 py-1 rounded text-on-surface-variant">React</span>
+                <span class="text-xs font-mono bg-[#1e1f26] px-3 py-1 rounded text-on-surface-variant">Flask</span>
+                <span class="text-xs font-mono bg-[#1e1f26] px-3 py-1 rounded text-on-surface-variant">YOLO</span>
+            </div>
+              <div class="flex gap-4 pt-2 border-t border-border-subtle">
+                <a href="https://github.com/Kavya656-sri"
+                  class="flex items-center gap-1 text-sm font-semibold text-primary hover:underline">
+                  <span class="material-symbols-outlined text-[18px]">code</span> GitHub
+                </a>
+                <!-- <a href="https://www.linkedin.com/in/kavya-sri-kanagaraj-022a14293/"
+                  class="flex items-center gap-1 text-sm font-semibold text-on-surface-variant hover:text-primary">
+                  <span class="material-symbols-outlined text-[18px]">open_in_new</span> Demo
+                </a> -->
+              </div>
+            </div>
+
+          </div>
+        </section>
+        <!-- Achievements -->
+        <section class="px-gutter py-stack-lg max-w-container-max mx-auto">
+            <h2 class="text-center text-4xl font-extrabold text-on-surface mb-stack-lg"
+                style="font-family: 'Outfit', sans-serif;">Achievements</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-stack-md">
+                <div
+                    class="p-stack-md border-2 border-border-subtle rounded-xl hover:shadow-[0_0_20px_rgba(78,222,163,0.3)] hover:border-primary transition-all duration-300 bg-surface">
+                    <span class="material-symbols-outlined text-primary text-3xl" data-icon="trophy">trophy</span>
+                    <h5 class="text-xl font-bold text-on-surface mt-3">Codethon Finalist</h5>
+                    <p class="font-body-sm text-on-surface-variant mt-2">National level coding competition finalist
+                        among 500+ participants.</p>
+                </div>
+                <div
+                    class="p-stack-md border-2 border-border-subtle rounded-xl hover:shadow-[0_0_20px_rgba(78,222,163,0.3)] hover:border-primary transition-all duration-300 bg-surface">
+                    <span class="material-symbols-outlined text-primary text-3xl"
+                        data-icon="description">description</span>
+                    <h5 class="text-xl font-bold text-on-surface mt-3">Smart Shoes Paper</h5>
+                    <p class="font-body-sm text-on-surface-variant mt-2">Research paper published on IoT-enabled
+                        footwear for visually impaired navigation.</p>
+                </div>
+                <div
+                    class="p-stack-md border-2 border-border-subtle rounded-xl hover:shadow-[0_0_20px_rgba(78,222,163,0.3)] hover:border-primary transition-all duration-300 bg-surface">
+                    <span class="material-symbols-outlined text-primary text-3xl"
+                        data-icon="award_star">award_star</span>
+                    <h5 class="text-xl font-bold text-on-surface mt-3">TANWISE Award</h5>
+                    <p class="font-body-sm text-on-surface-variant mt-2">Recognized for innovative technical proposal in
+                        sustainable tech.</p>
+                </div>
+            </div>
+        </section>
+        <!-- Certifications -->
+        <section class="px-gutter py-stack-lg max-w-container-max mx-auto">
+            <h2 class="text-center text-4xl font-extrabold text-on-surface mb-stack-lg"
+                style="font-family: 'Outfit', sans-serif;">Certifications</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-stack-md">
+                <div
+                    class="p-stack-md border-2 border-border-subtle rounded-xl hover:shadow-[0_0_20px_rgba(78,222,163,0.3)] hover:border-primary transition-all duration-300 bg-surface">
+                    <span class="material-symbols-outlined text-primary text-3xl"
+                        data-icon="workspace_premium">workspace_premium</span>
+                    <h5 class="text-xl font-bold text-on-surface mt-3">Nptel IOT-82%</h5>
+                    <p class="font-body-sm text-on-surface-variant mt-2">Elite gold certification in Internet of Things
+                        from NPTEL.</p>
+                </div>
+                <div
+                    class="p-stack-md border-2 border-border-subtle rounded-xl hover:shadow-[0_0_20px_rgba(78,222,163,0.3)] hover:border-primary transition-all duration-300 bg-surface">
+                    <span class="material-symbols-outlined text-primary text-3xl" data-icon="verified">verified</span>
+                    <h5 class="text-xl font-bold text-on-surface mt-3">Full Stack Development</h5>
+                    <p class="font-body-sm text-on-surface-variant mt-2">1-month comprehensive full stack development
+                        course provided by Novitech.</p>
+                </div>
+            </div>
+        </section>
+        <!-- Contact Section -->
+        <section class="px-gutter py-stack-lg border-t border-border-subtle bg-surface-container-lowest text-center"
+            id="contact">
+            <h2 class="font-headline-md text-on-surface mb-stack-lg">Connect</h2>
+            <div class="flex flex-col items-center gap-stack-lg mb-stack-md">
+                <a class="group flex flex-col items-center gap-2" href="mailto:kavyakanagaraj2@gmail.com">
+                    <div
+                        class="w-16 h-16 rounded-full border border-border-subtle flex items-center justify-center group-hover:border-primary group-hover:bg-primary/10 transition-all hover:shadow-[0_0_15px_rgba(78,222,163,0.3)]">
+                        <span
+                            class="material-symbols-outlined text-on-surface-variant group-hover:text-primary text-2xl"
+                            data-icon="mail">mail</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <span
+                            class="font-mono-label text-[12px] text-primary tracking-widest uppercase mb-1">Email</span>
+                        <span
+                            class="font-body-lg text-on-surface font-medium group-hover:text-primary transition-colors">kavyakanagaraj2@gmail.com</span>
+                    </div>
+                </a>
+                <a class="group flex flex-col items-center gap-2" href="tel:+919025742545">
+                    <div
+                        class="w-16 h-16 rounded-full border border-border-subtle flex items-center justify-center group-hover:border-primary group-hover:bg-primary/10 transition-all hover:shadow-[0_0_15px_rgba(78,222,163,0.3)]">
+                        <span
+                            class="material-symbols-outlined text-on-surface-variant group-hover:text-primary text-2xl"
+                            data-icon="call">call</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <span
+                            class="font-mono-label text-[12px] text-primary tracking-widest uppercase mb-1">Phone</span>
+                        <span
+                            class="font-body-lg text-on-surface font-medium group-hover:text-primary transition-colors">+91
+                            9025742545</span>
+                    </div>
+                </a>
+                <div class="group flex flex-col items-center gap-2">
+                    <div
+                        class="w-16 h-16 rounded-full border border-border-subtle flex items-center justify-center hover:border-primary hover:bg-primary/10 transition-all hover:shadow-[0_0_15px_rgba(78,222,163,0.3)]">
+                        <span
+                            class="material-symbols-outlined text-on-surface-variant group-hover:text-primary text-2xl"
+                            data-icon="location_on">location_on</span>
+                    </div>
+                    <div class="flex flex-col items-center">
+                        <span
+                            class="font-mono-label text-[12px] text-primary tracking-widest uppercase mb-1">Location</span>
+                        <span
+                            class="font-body-lg text-on-surface font-medium group-hover:text-primary transition-colors">Coimbatore,
+                            Tamilnadu</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer from JSON -->
+    <footer class="w-full border-t border-border-subtle bg-background">
+        <div
+            class="flex flex-col md:flex-row justify-center items-center max-w-container-max mx-auto px-gutter py-stack-lg gap-stack-lg">
+            <span class="font-label-mono text-label-mono text-on-surface">© 2024 Kavya Sri K. All rights
+                reserved.</span>
+        </div>
+    </footer>
+    <script>
+        // Micro-interactions
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Sticky header opacity on scroll
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 50) {
+                header.classList.add('shadow-xl');
+            } else {
+                header.classList.remove('shadow-xl');
+            }
+        });
+    </script>
+
+
+
+
+</body>
+
+</html>
